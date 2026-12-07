@@ -4,12 +4,12 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**163** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**164** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
 - [📊 Analytics & Tracking](#-analytics--tracking) (7)
-- [📣 Marketing, CRM & Email](#-marketing-crm--email) (21)
+- [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
 - [🇧🇷 Privacy — LGPD (Brazil)](#-privacy--lgpd-brazil) (11)
@@ -56,6 +56,7 @@
 | [**Laravel Rust Instantly**](https://github.com/jeffersongoncalves/laravel-rust-instantly) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Klaviyo**](https://github.com/jeffersongoncalves/laravel-rust-klaviyo) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Lemlist**](https://github.com/jeffersongoncalves/laravel-rust-lemlist) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Mail Editor**](https://github.com/jeffersongoncalves/laravel-rust-mail-editor) | — | — | — |
 | [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust OneSignal**](https://github.com/jeffersongoncalves/laravel-rust-onesignal) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Postmark**](https://github.com/jeffersongoncalves/laravel-rust-postmark) | `0.2.0` | ✅ passing | ⭐ 0 |
