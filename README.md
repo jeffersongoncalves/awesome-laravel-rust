@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**160** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**161** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -20,7 +20,7 @@
 - [🇧🇷 Brazil](#-brazil) (5)
 - [🔐 Auth, SSO & Security](#-auth-sso--security) (20)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
-- [💬 Support & Help Desk](#-support--help-desk) (3)
+- [💬 Support & Help Desk](#-support--help-desk) (4)
 - [📝 Content & Localization](#-content--localization) (6)
 - [🔗 Integrations & Automation](#-integrations--automation) (13)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (8)
@@ -53,7 +53,7 @@
 | [**Laravel Rust Dub**](https://github.com/jeffersongoncalves/laravel-rust-dub) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust HubSpot**](https://github.com/jeffersongoncalves/laravel-rust-hubspot) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Hunter**](https://github.com/jeffersongoncalves/laravel-rust-hunter) | `0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Instantly**](https://github.com/jeffersongoncalves/laravel-rust-instantly) | — | — | — |
+| [**Laravel Rust Instantly**](https://github.com/jeffersongoncalves/laravel-rust-instantly) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Klaviyo**](https://github.com/jeffersongoncalves/laravel-rust-klaviyo) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Lemlist**](https://github.com/jeffersongoncalves/laravel-rust-lemlist) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | `0.2.0` | ✅ passing | ⭐ 1 |
@@ -99,7 +99,7 @@
 | [**Laravel Rust LGPD Records**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-records) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust LGPD Retention**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust LGPD RIPD**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd) | `0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust LGPD Takedown**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-takedown) | — | — | — |
+| [**Laravel Rust LGPD Takedown**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-takedown) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust LGPD Vendors**](https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors) | `0.2.0` | ✅ passing | ⭐ 1 |
 
 ## 🇪🇺 Privacy — GDPR (EU)
@@ -214,6 +214,7 @@
 | [**Laravel Rust Help Desk**](https://github.com/jeffersongoncalves/laravel-rust-help-desk) | `0.2.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Rust Intercom**](https://github.com/jeffersongoncalves/laravel-rust-intercom) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Service Desk**](https://github.com/jeffersongoncalves/laravel-rust-service-desk) | `0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-rust-whatsapp-widget) | — | — | — |
 
 ## 📝 Content & Localization
 
@@ -252,7 +253,7 @@
 | [**Laravel Rust Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-discord-logger) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Image Cache**](https://github.com/jeffersongoncalves/laravel-rust-image-cache) | `0.2.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Rust Page Cache**](https://github.com/jeffersongoncalves/laravel-rust-page-cache) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Queue Consumer**](https://github.com/jeffersongoncalves/laravel-rust-queue-consumer) | — | — | — |
+| [**Laravel Rust Queue Consumer**](https://github.com/jeffersongoncalves/laravel-rust-queue-consumer) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Queue Management**](https://github.com/jeffersongoncalves/laravel-rust-queue-management) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Queue Worker**](https://github.com/jeffersongoncalves/laravel-rust-queue-worker) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Telegram Logger**](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger) | `0.2.0` | ✅ passing | ⭐ 1 |
