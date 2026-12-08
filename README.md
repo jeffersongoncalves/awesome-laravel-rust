@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**187** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**188** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (25)
+- [📊 Analytics & Tracking](#-analytics--tracking) (26)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -42,6 +42,7 @@
 | [**Laravel Rust Hotjar**](https://github.com/jeffersongoncalves/laravel-rust-hotjar) | — | — | — |
 | [**Laravel Rust Matomo**](https://github.com/jeffersongoncalves/laravel-rust-matomo) | — | — | — |
 | [**Laravel Rust Metrics Fathom**](https://github.com/jeffersongoncalves/laravel-rust-metrics-fathom) | — | — | — |
+| [**Laravel Rust Metrics GA4**](https://github.com/jeffersongoncalves/laravel-rust-metrics-ga4) | — | — | — |
 | [**Laravel Rust Metrics Matomo**](https://github.com/jeffersongoncalves/laravel-rust-metrics-matomo) | — | — | — |
 | [**Laravel Rust Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-rust-metrics-plausible) | — | — | — |
 | [**Laravel Rust Metrics PostHog**](https://github.com/jeffersongoncalves/laravel-rust-metrics-posthog) | — | — | — |
