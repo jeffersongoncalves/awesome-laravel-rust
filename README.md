@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**169** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**170** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (9)
+- [📊 Analytics & Tracking](#-analytics--tracking) (10)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -31,9 +31,10 @@
 | Crate | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Rust Adobe Analytics**](https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics) | `0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Clarity**](https://github.com/jeffersongoncalves/laravel-rust-clarity) | — | — | — |
-| [**Laravel Rust Fathom**](https://github.com/jeffersongoncalves/laravel-rust-fathom) | — | — | — |
+| [**Laravel Rust Clarity**](https://github.com/jeffersongoncalves/laravel-rust-clarity) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Fathom**](https://github.com/jeffersongoncalves/laravel-rust-fathom) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust GA4**](https://github.com/jeffersongoncalves/laravel-rust-ga4) | `0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Hotjar**](https://github.com/jeffersongoncalves/laravel-rust-hotjar) | — | — | — |
 | [**Laravel Rust Mixpanel API**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Optimizely**](https://github.com/jeffersongoncalves/laravel-rust-optimizely) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Page Visits**](https://github.com/jeffersongoncalves/laravel-rust-page-visits) | `0.2.0` | ✅ passing | ⭐ 1 |
@@ -262,7 +263,7 @@
 | [**Laravel Rust Queue Consumer**](https://github.com/jeffersongoncalves/laravel-rust-queue-consumer) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Queue Management**](https://github.com/jeffersongoncalves/laravel-rust-queue-management) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Queue Worker**](https://github.com/jeffersongoncalves/laravel-rust-queue-worker) | `0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger) | — | — | — |
+| [**Laravel Rust Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Telegram Logger**](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger) | `0.2.0` | ✅ passing | ⭐ 1 |
 
 ## 🧰 Developer Tools & Utilities
@@ -277,7 +278,7 @@
 | [**Laravel Rust Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Report Url**](https://github.com/jeffersongoncalves/laravel-rust-report-url) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Saved Filter**](https://github.com/jeffersongoncalves/laravel-rust-saved-filter) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Settings**](https://github.com/jeffersongoncalves/laravel-rust-settings) | — | — | — |
+| [**Laravel Rust Settings**](https://github.com/jeffersongoncalves/laravel-rust-settings) | `0.1.1` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Short URL**](https://github.com/jeffersongoncalves/laravel-rust-short-url) | `0.1.0` | ✅ passing | ⭐ 1 |
 
 ---
