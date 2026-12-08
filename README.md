@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**166** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**167** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -23,7 +23,7 @@
 - [💬 Support & Help Desk](#-support--help-desk) (5)
 - [📝 Content & Localization](#-content--localization) (6)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
-- [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (8)
+- [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (10)
 
 ## 📊 Analytics & Tracking
@@ -260,6 +260,7 @@
 | [**Laravel Rust Queue Consumer**](https://github.com/jeffersongoncalves/laravel-rust-queue-consumer) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Queue Management**](https://github.com/jeffersongoncalves/laravel-rust-queue-management) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Queue Worker**](https://github.com/jeffersongoncalves/laravel-rust-queue-worker) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger) | — | — | — |
 | [**Laravel Rust Telegram Logger**](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger) | `0.2.0` | ✅ passing | ⭐ 1 |
 
 ## 🧰 Developer Tools & Utilities
