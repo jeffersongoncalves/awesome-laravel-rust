@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**181** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**182** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (21)
+- [📊 Analytics & Tracking](#-analytics--tracking) (22)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -50,6 +50,7 @@
 | [**Laravel Rust Plausible**](https://github.com/jeffersongoncalves/laravel-rust-plausible) | — | — | — |
 | [**Laravel Rust PostHog**](https://github.com/jeffersongoncalves/laravel-rust-posthog) | `0.2.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Segment**](https://github.com/jeffersongoncalves/laravel-rust-segment) | `0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Simple Analytics**](https://github.com/jeffersongoncalves/laravel-rust-simple-analytics) | — | — | — |
 | [**Laravel Rust Umami**](https://github.com/jeffersongoncalves/laravel-rust-umami) | — | — | — |
 
 ## 📣 Marketing, CRM & Email
