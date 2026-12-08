@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**186** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**187** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (24)
+- [📊 Analytics & Tracking](#-analytics--tracking) (25)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -44,6 +44,7 @@
 | [**Laravel Rust Metrics Fathom**](https://github.com/jeffersongoncalves/laravel-rust-metrics-fathom) | — | — | — |
 | [**Laravel Rust Metrics Matomo**](https://github.com/jeffersongoncalves/laravel-rust-metrics-matomo) | — | — | — |
 | [**Laravel Rust Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-rust-metrics-plausible) | — | — | — |
+| [**Laravel Rust Metrics PostHog**](https://github.com/jeffersongoncalves/laravel-rust-metrics-posthog) | — | — | — |
 | [**Laravel Rust Mixpanel**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel) | — | — | — |
 | [**Laravel Rust Mixpanel API**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Optimizely**](https://github.com/jeffersongoncalves/laravel-rust-optimizely) | `0.1.0` | ✅ passing | ⭐ 1 |
