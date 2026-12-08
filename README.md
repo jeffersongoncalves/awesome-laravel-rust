@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**174** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**175** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (14)
+- [📊 Analytics & Tracking](#-analytics--tracking) (15)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -42,6 +42,7 @@
 | [**Laravel Rust Mixpanel API**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Optimizely**](https://github.com/jeffersongoncalves/laravel-rust-optimizely) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Page Visits**](https://github.com/jeffersongoncalves/laravel-rust-page-visits) | `0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Pixel**](https://github.com/jeffersongoncalves/laravel-rust-pixel) | — | — | — |
 | [**Laravel Rust PostHog**](https://github.com/jeffersongoncalves/laravel-rust-posthog) | `0.2.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Segment**](https://github.com/jeffersongoncalves/laravel-rust-segment) | `0.2.0` | ✅ passing | ⭐ 1 |
 
