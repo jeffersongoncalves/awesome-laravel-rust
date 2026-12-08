@@ -4,14 +4,14 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**188** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**189** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
 - [📊 Analytics & Tracking](#-analytics--tracking) (26)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
-- [🛡️ Privacy & Consent](#-privacy--consent) (1)
+- [🛡️ Privacy & Consent](#-privacy--consent) (2)
 - [🇧🇷 Privacy — LGPD (Brazil)](#-privacy--lgpd-brazil) (11)
 - [🇪🇺 Privacy — GDPR (EU)](#-privacy--gdpr-eu) (10)
 - [🇺🇸 Privacy — CCPA (California)](#-privacy--ccpa-california) (10)
@@ -31,31 +31,31 @@
 | Crate | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Rust Adobe Analytics**](https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics) | `0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Amplitude**](https://github.com/jeffersongoncalves/laravel-rust-amplitude) | — | — | — |
-| [**Laravel Rust Clarity**](https://github.com/jeffersongoncalves/laravel-rust-clarity) | `0.1.0` | ✅ passing | ⭐ 0 |
-| [**Laravel Rust Cloudflare Web Analytics**](https://github.com/jeffersongoncalves/laravel-rust-cloudflare-web-analytics) | — | — | — |
-| [**Laravel Rust Fathom**](https://github.com/jeffersongoncalves/laravel-rust-fathom) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Amplitude**](https://github.com/jeffersongoncalves/laravel-rust-amplitude) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Clarity**](https://github.com/jeffersongoncalves/laravel-rust-clarity) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Cloudflare Web Analytics**](https://github.com/jeffersongoncalves/laravel-rust-cloudflare-web-analytics) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Fathom**](https://github.com/jeffersongoncalves/laravel-rust-fathom) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust GA4**](https://github.com/jeffersongoncalves/laravel-rust-ga4) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust GoatCounter**](https://github.com/jeffersongoncalves/laravel-rust-goatcounter) | — | — | — |
-| [**Laravel Rust Gtag**](https://github.com/jeffersongoncalves/laravel-rust-gtag) | — | — | — |
-| [**Laravel Rust Gtm**](https://github.com/jeffersongoncalves/laravel-rust-gtm) | — | — | — |
-| [**Laravel Rust Hotjar**](https://github.com/jeffersongoncalves/laravel-rust-hotjar) | — | — | — |
-| [**Laravel Rust Matomo**](https://github.com/jeffersongoncalves/laravel-rust-matomo) | — | — | — |
-| [**Laravel Rust Metrics Fathom**](https://github.com/jeffersongoncalves/laravel-rust-metrics-fathom) | — | — | — |
-| [**Laravel Rust Metrics GA4**](https://github.com/jeffersongoncalves/laravel-rust-metrics-ga4) | — | — | — |
-| [**Laravel Rust Metrics Matomo**](https://github.com/jeffersongoncalves/laravel-rust-metrics-matomo) | — | — | — |
-| [**Laravel Rust Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-rust-metrics-plausible) | — | — | — |
-| [**Laravel Rust Metrics PostHog**](https://github.com/jeffersongoncalves/laravel-rust-metrics-posthog) | — | — | — |
-| [**Laravel Rust Mixpanel**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel) | — | — | — |
+| [**Laravel Rust GoatCounter**](https://github.com/jeffersongoncalves/laravel-rust-goatcounter) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Gtag**](https://github.com/jeffersongoncalves/laravel-rust-gtag) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Gtm**](https://github.com/jeffersongoncalves/laravel-rust-gtm) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Hotjar**](https://github.com/jeffersongoncalves/laravel-rust-hotjar) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Matomo**](https://github.com/jeffersongoncalves/laravel-rust-matomo) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Metrics Fathom**](https://github.com/jeffersongoncalves/laravel-rust-metrics-fathom) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Metrics GA4**](https://github.com/jeffersongoncalves/laravel-rust-metrics-ga4) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Metrics Matomo**](https://github.com/jeffersongoncalves/laravel-rust-metrics-matomo) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Metrics Plausible**](https://github.com/jeffersongoncalves/laravel-rust-metrics-plausible) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Metrics PostHog**](https://github.com/jeffersongoncalves/laravel-rust-metrics-posthog) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Mixpanel**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Mixpanel API**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Optimizely**](https://github.com/jeffersongoncalves/laravel-rust-optimizely) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Page Visits**](https://github.com/jeffersongoncalves/laravel-rust-page-visits) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Pixel**](https://github.com/jeffersongoncalves/laravel-rust-pixel) | — | — | — |
-| [**Laravel Rust Plausible**](https://github.com/jeffersongoncalves/laravel-rust-plausible) | — | — | — |
+| [**Laravel Rust Pixel**](https://github.com/jeffersongoncalves/laravel-rust-pixel) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Plausible**](https://github.com/jeffersongoncalves/laravel-rust-plausible) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust PostHog**](https://github.com/jeffersongoncalves/laravel-rust-posthog) | `0.2.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Segment**](https://github.com/jeffersongoncalves/laravel-rust-segment) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Simple Analytics**](https://github.com/jeffersongoncalves/laravel-rust-simple-analytics) | — | — | — |
-| [**Laravel Rust Umami**](https://github.com/jeffersongoncalves/laravel-rust-umami) | — | — | — |
+| [**Laravel Rust Simple Analytics**](https://github.com/jeffersongoncalves/laravel-rust-simple-analytics) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Umami**](https://github.com/jeffersongoncalves/laravel-rust-umami) | `0.1.0` | ✅ passing | ⭐ 0 |
 
 ## 📣 Marketing, CRM & Email
 
@@ -104,6 +104,7 @@
 
 | Crate | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
+| [**Laravel Rust Cookie Consent**](https://github.com/jeffersongoncalves/laravel-rust-cookie-consent) | — | — | — |
 | [**Laravel Rust Privacy**](https://github.com/jeffersongoncalves/laravel-rust-privacy) | `0.2.0` | ✅ passing | ⭐ 1 |
 
 ## 🇧🇷 Privacy — LGPD (Brazil)
@@ -232,12 +233,12 @@
 
 | Crate | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Rust Crisp**](https://github.com/jeffersongoncalves/laravel-rust-crisp) | — | — | — |
+| [**Laravel Rust Crisp**](https://github.com/jeffersongoncalves/laravel-rust-crisp) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Help Desk**](https://github.com/jeffersongoncalves/laravel-rust-help-desk) | `0.2.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Rust Intercom**](https://github.com/jeffersongoncalves/laravel-rust-intercom) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Knowledge Base**](https://github.com/jeffersongoncalves/laravel-rust-knowledge-base) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Service Desk**](https://github.com/jeffersongoncalves/laravel-rust-service-desk) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Tawk.to**](https://github.com/jeffersongoncalves/laravel-rust-tawk-to) | — | — | — |
+| [**Laravel Rust Tawk.to**](https://github.com/jeffersongoncalves/laravel-rust-tawk-to) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust WhatsApp Widget**](https://github.com/jeffersongoncalves/laravel-rust-whatsapp-widget) | `0.1.0` | ✅ passing | ⭐ 1 |
 
 ## 📝 Content & Localization
@@ -281,7 +282,7 @@
 | [**Laravel Rust Queue Consumer**](https://github.com/jeffersongoncalves/laravel-rust-queue-consumer) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Queue Management**](https://github.com/jeffersongoncalves/laravel-rust-queue-management) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Queue Worker**](https://github.com/jeffersongoncalves/laravel-rust-queue-worker) | `0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Settings Discord Logger**](https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Telegram Logger**](https://github.com/jeffersongoncalves/laravel-rust-telegram-logger) | `0.2.0` | ✅ passing | ⭐ 1 |
 
 ## 🧰 Developer Tools & Utilities
