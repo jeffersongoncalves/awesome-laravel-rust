@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**165** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**166** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -24,7 +24,7 @@
 - [📝 Content & Localization](#-content--localization) (6)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (8)
-- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (9)
+- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (10)
 
 ## 📊 Analytics & Tracking
 
@@ -274,6 +274,7 @@
 | [**Laravel Rust Pwa Service Worker**](https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Report Url**](https://github.com/jeffersongoncalves/laravel-rust-report-url) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Saved Filter**](https://github.com/jeffersongoncalves/laravel-rust-saved-filter) | `0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Settings**](https://github.com/jeffersongoncalves/laravel-rust-settings) | — | — | — |
 | [**Laravel Rust Short URL**](https://github.com/jeffersongoncalves/laravel-rust-short-url) | `0.1.0` | ✅ passing | ⭐ 1 |
 
 ---
