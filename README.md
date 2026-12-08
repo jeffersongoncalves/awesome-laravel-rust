@@ -4,11 +4,11 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**167** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**168** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
-- [📊 Analytics & Tracking](#-analytics--tracking) (7)
+- [📊 Analytics & Tracking](#-analytics--tracking) (8)
 - [📣 Marketing, CRM & Email](#-marketing-crm--email) (22)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (1)
@@ -31,6 +31,7 @@
 | Crate | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Rust Adobe Analytics**](https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Clarity**](https://github.com/jeffersongoncalves/laravel-rust-clarity) | — | — | — |
 | [**Laravel Rust GA4**](https://github.com/jeffersongoncalves/laravel-rust-ga4) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Mixpanel API**](https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Optimizely**](https://github.com/jeffersongoncalves/laravel-rust-optimizely) | `0.1.0` | ✅ passing | ⭐ 1 |
