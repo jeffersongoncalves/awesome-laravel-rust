@@ -4,12 +4,12 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**196** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**197** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
 - [📊 Analytics & Tracking](#-analytics--tracking) (27)
-- [📣 Marketing, CRM & Email](#-marketing-crm--email) (23)
+- [📣 Marketing, CRM & Email](#-marketing-crm--email) (24)
 - [🎯 Ads, SEO & Reviews](#-ads-seo--reviews) (11)
 - [🛡️ Privacy & Consent](#-privacy--consent) (2)
 - [🇧🇷 Privacy — LGPD (Brazil)](#-privacy--lgpd-brazil) (11)
@@ -76,9 +76,10 @@
 | [**Laravel Rust Instantly**](https://github.com/jeffersongoncalves/laravel-rust-instantly) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Klaviyo**](https://github.com/jeffersongoncalves/laravel-rust-klaviyo) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Lemlist**](https://github.com/jeffersongoncalves/laravel-rust-lemlist) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Mail**](https://github.com/jeffersongoncalves/laravel-rust-mail) | — | — | — |
 | [**Laravel Rust Mail Editor**](https://github.com/jeffersongoncalves/laravel-rust-mail-editor) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Newsletter**](https://github.com/jeffersongoncalves/laravel-rust-newsletter) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Newsletter**](https://github.com/jeffersongoncalves/laravel-rust-newsletter) | `0.1.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Rust OneSignal**](https://github.com/jeffersongoncalves/laravel-rust-onesignal) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Postmark**](https://github.com/jeffersongoncalves/laravel-rust-postmark) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Resend**](https://github.com/jeffersongoncalves/laravel-rust-resend) | `0.1.0` | ✅ passing | ⭐ 1 |
