@@ -247,13 +247,13 @@
 | Crate | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Rust Auto Translate**](https://github.com/jeffersongoncalves/laravel-rust-auto-translate) | `0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Benefit**](https://github.com/jeffersongoncalves/laravel-rust-benefit) | — | — | — |
-| [**Laravel Rust FAQ**](https://github.com/jeffersongoncalves/laravel-rust-faq) | — | — | — |
-| [**Laravel Rust How It Works**](https://github.com/jeffersongoncalves/laravel-rust-how-it-works) | — | — | — |
+| [**Laravel Rust Benefit**](https://github.com/jeffersongoncalves/laravel-rust-benefit) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust FAQ**](https://github.com/jeffersongoncalves/laravel-rust-faq) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust How It Works**](https://github.com/jeffersongoncalves/laravel-rust-how-it-works) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Locale Cookie**](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Markdown**](https://github.com/jeffersongoncalves/laravel-rust-markdown) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Testimonial**](https://github.com/jeffersongoncalves/laravel-rust-testimonial) | — | — | — |
+| [**Laravel Rust Testimonial**](https://github.com/jeffersongoncalves/laravel-rust-testimonial) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Translation Manager**](https://github.com/jeffersongoncalves/laravel-rust-translation-manager) | `0.2.0` | ✅ passing | ⭐ 1 |
 
