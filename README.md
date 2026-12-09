@@ -78,7 +78,7 @@
 | [**Laravel Rust Lemlist**](https://github.com/jeffersongoncalves/laravel-rust-lemlist) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Mail Editor**](https://github.com/jeffersongoncalves/laravel-rust-mail-editor) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Mailchimp**](https://github.com/jeffersongoncalves/laravel-rust-mailchimp) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Newsletter**](https://github.com/jeffersongoncalves/laravel-rust-newsletter) | — | — | — |
+| [**Laravel Rust Newsletter**](https://github.com/jeffersongoncalves/laravel-rust-newsletter) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust OneSignal**](https://github.com/jeffersongoncalves/laravel-rust-onesignal) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Postmark**](https://github.com/jeffersongoncalves/laravel-rust-postmark) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Resend**](https://github.com/jeffersongoncalves/laravel-rust-resend) | `0.1.0` | ✅ passing | ⭐ 1 |
@@ -249,7 +249,7 @@
 |:--|:--:|:--:|:--:|
 | [**Laravel Rust Auto Translate**](https://github.com/jeffersongoncalves/laravel-rust-auto-translate) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Benefit**](https://github.com/jeffersongoncalves/laravel-rust-benefit) | `0.1.0` | ✅ passing | ⭐ 0 |
-| [**Laravel Rust CMS**](https://github.com/jeffersongoncalves/laravel-rust-cms) | — | — | — |
+| [**Laravel Rust CMS**](https://github.com/jeffersongoncalves/laravel-rust-cms) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust FAQ**](https://github.com/jeffersongoncalves/laravel-rust-faq) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust How It Works**](https://github.com/jeffersongoncalves/laravel-rust-how-it-works) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Locale Cookie**](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie) | `0.2.0` | ✅ passing | ⭐ 1 |
