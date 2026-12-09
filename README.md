@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**194** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**195** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -21,7 +21,7 @@
 - [🔐 Auth, SSO & Security](#-auth-sso--security) (21)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
-- [📝 Content & Localization](#-content--localization) (10)
+- [📝 Content & Localization](#-content--localization) (11)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (10)
@@ -248,6 +248,7 @@
 |:--|:--:|:--:|:--:|
 | [**Laravel Rust Auto Translate**](https://github.com/jeffersongoncalves/laravel-rust-auto-translate) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Benefit**](https://github.com/jeffersongoncalves/laravel-rust-benefit) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust CMS**](https://github.com/jeffersongoncalves/laravel-rust-cms) | — | — | — |
 | [**Laravel Rust FAQ**](https://github.com/jeffersongoncalves/laravel-rust-faq) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust How It Works**](https://github.com/jeffersongoncalves/laravel-rust-how-it-works) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Locale Cookie**](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie) | `0.2.0` | ✅ passing | ⭐ 1 |
