@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**205** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**206** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -18,7 +18,7 @@
 - [🇺🇸 Privacy — US state laws](#-privacy--us-state-laws) (7)
 - [⚜️ Privacy — Quebec Law 25](#-privacy--quebec-law-25) (10)
 - [🇧🇷 Brazil](#-brazil) (5)
-- [🔐 Auth, SSO & Security](#-auth-sso--security) (21)
+- [🔐 Auth, SSO & Security](#-auth-sso--security) (22)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
 - [📝 Content & Localization](#-content--localization) (12)
@@ -212,6 +212,7 @@
 | [**Laravel Rust Scanner Guard Traefik**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Security Headers**](https://github.com/jeffersongoncalves/laravel-rust-security-headers) | `0.2.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Rust Session Management**](https://github.com/jeffersongoncalves/laravel-rust-session-management) | `0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Socialite**](https://github.com/jeffersongoncalves/laravel-rust-socialite) | — | — | — |
 | [**Laravel Rust SSO Client**](https://github.com/jeffersongoncalves/laravel-rust-sso-client) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust SSO Server**](https://github.com/jeffersongoncalves/laravel-rust-sso-server) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard) | `0.2.0` | ✅ passing | ⭐ 1 |
