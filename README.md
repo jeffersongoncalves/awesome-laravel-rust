@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**198** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**199** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -24,7 +24,7 @@
 - [📝 Content & Localization](#-content--localization) (11)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
-- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (11)
+- [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
 
 ## 📊 Analytics & Tracking
 
@@ -298,6 +298,7 @@
 | Crate | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
 | [**Laravel Rust Ban**](https://github.com/jeffersongoncalves/laravel-rust-ban) | — | — | — |
+| [**Laravel Rust Carve**](https://github.com/jeffersongoncalves/laravel-rust-carve) | — | — | — |
 | [**Laravel Rust Created By**](https://github.com/jeffersongoncalves/laravel-rust-created-by) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Favicon**](https://github.com/jeffersongoncalves/laravel-rust-favicon) | `0.1.0` | ✅ passing | ⭐ 1 |
