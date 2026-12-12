@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**202** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**203** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -21,7 +21,7 @@
 - [🔐 Auth, SSO & Security](#-auth-sso--security) (21)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
-- [📝 Content & Localization](#-content--localization) (11)
+- [📝 Content & Localization](#-content--localization) (12)
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
@@ -257,6 +257,7 @@
 | [**Laravel Rust Locale Cookie**](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Markdown**](https://github.com/jeffersongoncalves/laravel-rust-markdown) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents) | `0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Open Hours**](https://github.com/jeffersongoncalves/laravel-rust-open-hours) | — | — | — |
 | [**Laravel Rust Testimonial**](https://github.com/jeffersongoncalves/laravel-rust-testimonial) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Translation Manager**](https://github.com/jeffersongoncalves/laravel-rust-translation-manager) | `0.2.0` | ✅ passing | ⭐ 1 |
