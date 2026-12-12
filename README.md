@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**203** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**204** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -22,7 +22,7 @@
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
 - [📝 Content & Localization](#-content--localization) (12)
-- [🔗 Integrations & Automation](#-integrations--automation) (14)
+- [🔗 Integrations & Automation](#-integrations--automation) (15)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
 - [📦 Other](#-other) (3)
@@ -277,6 +277,7 @@
 | [**Laravel Rust SavvyCal**](https://github.com/jeffersongoncalves/laravel-rust-savvycal) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Typeform**](https://github.com/jeffersongoncalves/laravel-rust-typeform) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Webflow**](https://github.com/jeffersongoncalves/laravel-rust-webflow) | `0.1.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust Webhooks**](https://github.com/jeffersongoncalves/laravel-rust-webhooks) | — | — | — |
 | [**Laravel Rust Wistia**](https://github.com/jeffersongoncalves/laravel-rust-wistia) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust WordPress**](https://github.com/jeffersongoncalves/laravel-rust-wordpress) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Zapier**](https://github.com/jeffersongoncalves/laravel-rust-zapier) | `0.1.0` | ✅ passing | ⭐ 1 |
