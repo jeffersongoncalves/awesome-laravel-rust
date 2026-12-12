@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**207** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**208** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -25,7 +25,7 @@
 - [🔗 Integrations & Automation](#-integrations--automation) (15)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
-- [📦 Other](#-other) (4)
+- [📦 Other](#-other) (5)
 
 ## 📊 Analytics & Tracking
 
@@ -201,7 +201,7 @@
 | [**Laravel Rust Admin**](https://github.com/jeffersongoncalves/laravel-rust-admin) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust IP Reputation**](https://github.com/jeffersongoncalves/laravel-rust-ip-reputation) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust OIDC**](https://github.com/jeffersongoncalves/laravel-rust-oidc) | — | — | — |
+| [**Laravel Rust OIDC**](https://github.com/jeffersongoncalves/laravel-rust-oidc) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust SAML2**](https://github.com/jeffersongoncalves/laravel-rust-saml2) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Scanner Guard**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-apache) | `0.2.0` | ✅ passing | ⭐ 1 |
@@ -213,7 +213,7 @@
 | [**Laravel Rust Scanner Guard Traefik**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Security Headers**](https://github.com/jeffersongoncalves/laravel-rust-security-headers) | `0.2.0` | ✅ passing | ⭐ 2 |
 | [**Laravel Rust Session Management**](https://github.com/jeffersongoncalves/laravel-rust-session-management) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Socialite**](https://github.com/jeffersongoncalves/laravel-rust-socialite) | — | — | — |
+| [**Laravel Rust Socialite**](https://github.com/jeffersongoncalves/laravel-rust-socialite) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust SSO Client**](https://github.com/jeffersongoncalves/laravel-rust-sso-client) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust SSO Server**](https://github.com/jeffersongoncalves/laravel-rust-sso-server) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard) | `0.2.0` | ✅ passing | ⭐ 1 |
@@ -259,7 +259,7 @@
 | [**Laravel Rust Locale Cookie**](https://github.com/jeffersongoncalves/laravel-rust-locale-cookie) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Markdown**](https://github.com/jeffersongoncalves/laravel-rust-markdown) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Markdown for Agents**](https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Open Hours**](https://github.com/jeffersongoncalves/laravel-rust-open-hours) | — | — | — |
+| [**Laravel Rust Open Hours**](https://github.com/jeffersongoncalves/laravel-rust-open-hours) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Testimonial**](https://github.com/jeffersongoncalves/laravel-rust-testimonial) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Topic Normalizer**](https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Translation Manager**](https://github.com/jeffersongoncalves/laravel-rust-translation-manager) | `0.2.0` | ✅ passing | ⭐ 1 |
@@ -279,7 +279,7 @@
 | [**Laravel Rust SavvyCal**](https://github.com/jeffersongoncalves/laravel-rust-savvycal) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Typeform**](https://github.com/jeffersongoncalves/laravel-rust-typeform) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Webflow**](https://github.com/jeffersongoncalves/laravel-rust-webflow) | `0.1.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Webhooks**](https://github.com/jeffersongoncalves/laravel-rust-webhooks) | — | — | — |
+| [**Laravel Rust Webhooks**](https://github.com/jeffersongoncalves/laravel-rust-webhooks) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Wistia**](https://github.com/jeffersongoncalves/laravel-rust-wistia) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust WordPress**](https://github.com/jeffersongoncalves/laravel-rust-wordpress) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Zapier**](https://github.com/jeffersongoncalves/laravel-rust-zapier) | `0.1.0` | ✅ passing | ⭐ 1 |
@@ -302,8 +302,8 @@
 
 | Crate | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Rust Ban**](https://github.com/jeffersongoncalves/laravel-rust-ban) | — | — | — |
-| [**Laravel Rust Carve**](https://github.com/jeffersongoncalves/laravel-rust-carve) | — | — | — |
+| [**Laravel Rust Ban**](https://github.com/jeffersongoncalves/laravel-rust-ban) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Carve**](https://github.com/jeffersongoncalves/laravel-rust-carve) | `0.1.0` | ✅ passing | ⭐ 0 |
 | [**Laravel Rust Created By**](https://github.com/jeffersongoncalves/laravel-rust-created-by) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Fake Cartoons**](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Favicon**](https://github.com/jeffersongoncalves/laravel-rust-favicon) | `0.1.0` | ✅ passing | ⭐ 1 |
@@ -319,10 +319,11 @@
 
 | Crate | Release | Tests | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Rust Keyable**](https://github.com/jeffersongoncalves/laravel-rust-keyable) | — | — | — |
-| [**Laravel Rust One Time Operations**](https://github.com/jeffersongoncalves/laravel-rust-one-time-operations) | — | — | — |
-| [**Laravel Rust Review Rateable**](https://github.com/jeffersongoncalves/laravel-rust-review-rateable) | — | — | — |
-| [**Laravel Rust Whatsapp**](https://github.com/jeffersongoncalves/laravel-rust-whatsapp) | — | — | — |
+| [**Laravel Rust Keyable**](https://github.com/jeffersongoncalves/laravel-rust-keyable) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust One Time Operations**](https://github.com/jeffersongoncalves/laravel-rust-one-time-operations) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Passkeys**](https://github.com/jeffersongoncalves/laravel-rust-passkeys) | — | — | — |
+| [**Laravel Rust Review Rateable**](https://github.com/jeffersongoncalves/laravel-rust-review-rateable) | `0.1.0` | ✅ passing | ⭐ 0 |
+| [**Laravel Rust Whatsapp**](https://github.com/jeffersongoncalves/laravel-rust-whatsapp) | `0.1.0` | ✅ passing | ⭐ 0 |
 
 ---
 
