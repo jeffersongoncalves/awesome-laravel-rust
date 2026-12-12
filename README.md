@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**204** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**205** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -25,7 +25,7 @@
 - [🔗 Integrations & Automation](#-integrations--automation) (15)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
-- [📦 Other](#-other) (3)
+- [📦 Other](#-other) (4)
 
 ## 📊 Analytics & Tracking
 
@@ -320,6 +320,7 @@
 | [**Laravel Rust Keyable**](https://github.com/jeffersongoncalves/laravel-rust-keyable) | — | — | — |
 | [**Laravel Rust One Time Operations**](https://github.com/jeffersongoncalves/laravel-rust-one-time-operations) | — | — | — |
 | [**Laravel Rust Review Rateable**](https://github.com/jeffersongoncalves/laravel-rust-review-rateable) | — | — | — |
+| [**Laravel Rust Whatsapp**](https://github.com/jeffersongoncalves/laravel-rust-whatsapp) | — | — | — |
 
 ---
 
