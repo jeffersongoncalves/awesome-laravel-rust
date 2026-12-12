@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**199** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**200** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -25,6 +25,7 @@
 - [🔗 Integrations & Automation](#-integrations--automation) (14)
 - [⚙️ Infrastructure, Queues & Logging](#-infrastructure-queues--logging) (9)
 - [🧰 Developer Tools & Utilities](#-developer-tools--utilities) (12)
+- [📦 Other](#-other) (1)
 
 ## 📊 Analytics & Tracking
 
@@ -309,6 +310,12 @@
 | [**Laravel Rust Saved Filter**](https://github.com/jeffersongoncalves/laravel-rust-saved-filter) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Settings**](https://github.com/jeffersongoncalves/laravel-rust-settings) | `0.1.1` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Short URL**](https://github.com/jeffersongoncalves/laravel-rust-short-url) | `0.1.0` | ✅ passing | ⭐ 1 |
+
+## 📦 Other
+
+| Crate | Release | Tests | Stars |
+|:--|:--:|:--:|:--:|
+| [**Laravel Rust Keyable**](https://github.com/jeffersongoncalves/laravel-rust-keyable) | — | — | — |
 
 ---
 
