@@ -4,7 +4,7 @@
 
 > Ports of Laravel packages to **[Laravel for Rust](https://laravel.com/rust)** (beta), grouped by category.
 
-**206** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**207** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 ## Contents
 
@@ -18,7 +18,7 @@
 - [🇺🇸 Privacy — US state laws](#-privacy--us-state-laws) (7)
 - [⚜️ Privacy — Quebec Law 25](#-privacy--quebec-law-25) (10)
 - [🇧🇷 Brazil](#-brazil) (5)
-- [🔐 Auth, SSO & Security](#-auth-sso--security) (22)
+- [🔐 Auth, SSO & Security](#-auth-sso--security) (23)
 - [💳 Payments, Commerce & Affiliates](#-payments-commerce--affiliates) (8)
 - [💬 Support & Help Desk](#-support--help-desk) (7)
 - [📝 Content & Localization](#-content--localization) (12)
@@ -201,6 +201,7 @@
 | [**Laravel Rust Admin**](https://github.com/jeffersongoncalves/laravel-rust-admin) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Html Sanitizer**](https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust IP Reputation**](https://github.com/jeffersongoncalves/laravel-rust-ip-reputation) | `0.2.0` | ✅ passing | ⭐ 1 |
+| [**Laravel Rust OIDC**](https://github.com/jeffersongoncalves/laravel-rust-oidc) | — | — | — |
 | [**Laravel Rust SAML2**](https://github.com/jeffersongoncalves/laravel-rust-saml2) | `0.1.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Scanner Guard**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Scanner Guard Apache**](https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-apache) | `0.2.0` | ✅ passing | ⭐ 1 |
