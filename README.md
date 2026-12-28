@@ -219,7 +219,7 @@
 | [**Laravel Rust Ssrf Guard**](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust Teams**](https://github.com/jeffersongoncalves/laravel-rust-teams) | `0.2.0` | ✅ passing | ⭐ 1 |
 | [**Laravel Rust User**](https://github.com/jeffersongoncalves/laravel-rust-user) | `0.2.0` | ✅ passing | ⭐ 1 |
-| [**Laravel Rust Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint) | `0.2.0` | ✅ passing | ⭐ 2 |
+| [**Laravel Rust Visitor Fingerprint**](https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint) | `0.2.0` | ✅ passing | ⭐ 3 |
 | [**Laravel Rust Webhook Signatures**](https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures) | `0.2.0` | ✅ passing | ⭐ 1 |
 
 ## 💳 Payments, Commerce & Affiliates
@@ -327,4 +327,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-27. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-28. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
